@@ -48,8 +48,8 @@ $config = [
             'clients' => [
                 'google' => [
                     'class' => 'yii\authclient\clients\Google',
-                    'clientId' => '',
-                    'clientSecret' => '',
+                    'clientId' => '455276568693-k9nqhknk00fj8naisfgarlc5lo5ie8t0.apps.googleusercontent.com',
+                    'clientSecret' => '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',
                     'scope' => 'openid email profile',
                 ],
             ],
